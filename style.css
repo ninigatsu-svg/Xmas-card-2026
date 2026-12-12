@@ -1,0 +1,457 @@
+/*==========================
+1. General Page Setting
+==============================*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F9F5EA;
+    font-family: Georgia, serfit;
+
+    min-height: 100vh;
+
+    display:flex;
+    justify-content: center;
+    align-items:center;
+
+    padding: 30px;
+
+}
+/*=============================
+2. Christmas card
+===============================*/
+.christmas-card{
+    background-color: #FFFDF7;
+
+    width: 100%;
+    max-width: 600px;
+
+    padding: 55px 40px;
+
+    text-align: center;
+
+    border: 1px solid #E6D9BB;
+    border-radius: 12px;
+
+    box-shadow: 0 10px 35px rgba(50, 40, 20, 0.08)
+    inset 0 0 0 6px #FFFDF7;
+
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease,
+
+    animation: cardEntrance 1.2s ease-out forwards;
+
+}
+.christmas-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(50, 40, 20, 0.12);
+}
+
+/*==============================
+3. Season Greetings
+==================================*/
+.season-label{
+    color: #9B793D;
+
+    font-size: 12px;
+    letter-spacing: 4px;
+
+    margin-bottom: 35px;
+
+}
+/*================================
+4. Christmas Tree
+=================================*/
+/* .christmas-tree{
+    font-size: 100px;
+
+    margin-bottom: 15px;
+} */
+ /*==============================
+4.1 Christmas tree Illustration
+================================*/
+.christmas-tree{
+    width: 220px;
+    height: 245px;
+
+    position: relative;
+    
+    margin:0 auto 20px;
+}
+/*Golden star*/
+.tree-star{
+   
+    position: absolute;
+
+    top: 0;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: #D8A63D;
+    font-size: 38px;
+
+    z-index: 5;
+
+    animation: twinkle 2s ease-in-out infinite;
+}
+/* Green branches */
+
+.tree-layer{
+    position: absolute;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background: linear-gradient(135deg, #3D714A,#21462F);
+
+    clip-path: polygon(
+        50% 0,
+        100% 100%,
+        0 100%
+    );
+}
+/* Top branch */
+
+.tree-top{
+    top: 40px;
+
+    width: 85px;
+    height: 85px;
+
+}
+/* Middle branch */
+
+.tree-middle{
+    top: 75px;
+
+    width: 145px;
+    height: 110px;
+}
+/* Bottom branch */
+.tree-bottom{
+    top: 110px;
+
+    width: 205px;
+    height: 125px;
+}
+
+/* Golden decorative lights */
+.tree-light{
+    position: absolute;
+
+    width: 8px;
+    height: 8px;
+
+    background-color: #E5B94F;
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 10px #E5B94F;
+
+    z-index: 4;
+
+    animation: glow 1.8s ease-in-out infinite alternate;
+}
+.light-one{
+    top: 95px;
+    left: 105px;
+
+    animation-delay: 0s;
+}
+.light-two {
+    top: 130px;
+    left: 70px;
+
+    animation-delay: 0.3s;
+}
+
+.light-three {
+    top: 145px;
+    left: 145px;
+
+    animation-delay: 0.6s;
+}
+
+.light-four {
+    top: 175px;
+    left: 45px;
+
+    animation-delay: 0.9s;
+}
+
+.light-five {
+    top: 190px;
+    left: 165px;
+
+    animation-delay: 0.4s;
+}
+
+.light-six {
+    top: 205px;
+    left: 105px;
+
+    animation-delay: 0.7s;
+}
+
+
+/* Brown tree trunk */
+
+.tree-trunk {
+    position: absolute;
+
+    width: 22px;
+    height: 28px;
+
+    background-color: #956039;
+
+    bottom: 0;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 1;
+}
+
+
+
+
+
+/*================================
+5. Main Greeting
+==================================*/
+.main-title{
+    color: #A72e24;
+
+    font-size: 48px;
+    font-weight: normal;
+    font-style: italic;
+
+    margin-bottom: 18px;
+
+    animation: fadeIn 2s ease forwards;
+
+}
+/*==============================
+6. Decoration - Star
+==============================*/
+.star{
+    color: #C49A45;
+
+    font-size: 22px;
+    letter-spacing: 8px;
+
+    margin-bottom: 25px;
+}
+/*==============================
+7. Blessing message
+================================*/
+.blessing-title{
+    color: #244A35;
+
+    font-size: 25px;
+    font-weight: normal;
+
+    margin-bottom: 15px;
+
+    animation: fadeIn 1.5s ease forwards;
+    animation-delay: 1s;
+    opacity: 0;
+}
+.blessing-message{
+    color: #526052;
+
+    font-size: 15px;
+    line-height: 1.8;
+
+    max-width: 400px;
+    margin: 0 auto;
+
+    animation: fadeIn 1.5s ease forwards;
+    animation-delay: 2s;
+    opacity: 0;
+}
+/*============================
+8. Footer
+==============================*/
+.card-footer{
+    border-top: 1px solid #E6D9BB;
+
+    margin-top: 35px;
+    padding-top: 25px;
+
+}
+.card-footer p{
+    color: #244A35;
+
+    font-size: 13px;
+}
+.card-footer h3{
+    color: #A72e24;
+
+    font-size: 21px;
+    font-weight: normal;
+    font-style: italic;
+
+    margin-top: 20px;
+}
+
+/* =========================
+9. Floating sparkles 
+=============================*/
+.christmas-card{
+    position: relative;
+}
+
+.sparkle{
+    position:absolute;
+
+    color: #C49A45;
+    font-size: 18px;
+
+    pointer-events: none;
+
+    animation: sparkleFloat 3s ease-in-out infinite;
+}
+/* Sparkle positions */
+
+.sparkle-one {
+    top: 12%;
+    left: 12%;
+}
+
+.sparkle-two {
+    top: 25%;
+    right: 10%;
+
+    animation-delay: 0.5s;
+}
+
+.sparkle-three {
+    top: 55%;
+    left: 8%;
+
+    animation-delay: 1s;
+}
+
+.sparkle-four {
+    top: 65%;
+    right: 9%;
+
+    animation-delay: 1.5s;
+}
+
+.sparkle-five {
+    bottom: 18%;
+    left: 50%;
+
+    animation-delay: 2s;
+}
+/* Floating animation */
+
+@keyframes sparkleFloat {
+    0%, 100%{
+        opacity: 0.3;
+        transform: translateY(0) rotate(0deg);
+    }
+    50%{
+        opacity: 1;
+        transform: translateY(-12px) rotate(20deg);
+    }
+    
+}
+
+
+/* --------------------------------------- */
+
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 1;
+        transform: translateX(-50%) scale(1);
+    }
+    50%{
+        opacity: 0.5;
+        transform: translateX(-50%) scale(1.2);
+    }
+    
+}
+
+@keyframes glow {
+    from{
+        opacity: 0.5;
+        box-shadow: 0 0 3px #E5B94F;
+    }
+    to{
+        opacity: 1;
+        box-shadow: 0 0 15px #E5B94F;
+    }
+    
+}
+
+@keyframes fadeIn {
+    from{
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+    
+}
+
+@keyframes cardEntrance {
+    from{
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(prefers-reduced-motion: reduce){
+    *,
+    *::before,
+    *::after{
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* ======================
+10. Responsive design 
+=========================*/
+
+@media (max-width: 600px){
+    body{padding: 15px;
+    }
+    .christmas-card{
+        padding: 40px 20px;
+    }
+    .main-title{
+        font-size: 34px;
+    }
+    .blessing-title{
+        font-size: 21px;
+    }
+    .blessing-message{
+        font-size: 14px;
+    }
+    .christmas-tree{
+        transform: scale(0.85);
+        transform-origin: top center;
+        margin-bottom: 0;
+    }
+    .season-label{
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+}
